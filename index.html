@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta para Ti </title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Crimson+Text&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at center, #f5e6e0, #d4b8b1);
+      font-family: 'Crimson Text', serif;
+      color: #3a2d2d;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .carta {
+      background-color: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+      max-width: 600px;
+      padding: 40px;
+      text-align: center;
+      position: relative;
+      animation: aparecer 1.5s ease-in-out;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.5em;
+      color: #7b3e3e;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.15em;
+      line-height: 1.8;
+      text-align: justify;
+      margin-bottom: 25px;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #b78c7b;
+      width: 60%;
+      margin: 20px auto;
+      opacity: 0.6;
+    }
+
+    audio {
+      width: 100%;
+      border-radius: 10px;
+      outline: none;
+    }
+
+    footer {
+      margin-top: 25px;
+      font-style: italic;
+      color: #6e5555;
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Fondo de textura suave */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+      opacity: 0.3;
+      z-index: -1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="carta">
+    <h1>Para Ti</h1>
+    <hr>
+    <p>
+       Hoy quise escribirte algo sencillo, sin tantas palabras rebuscadas.  
+      Solo quería que supieras que te tengo presente,  
+      y que esta canción me recuerda a ti cada vez que la escucho.  
+      A veces no hacen falta grandes discursos,  
+      solo un pequeño gesto para decir: gracias por estar
+    </p>
+    <audio controls autoplay loop>
+      <source src="can1.mp3" type="audio/mpeg">
+    </audio>
+
+    <footer>
+      Con cariño,<br>
+      <b>Tu chef privado </b>
+    </footer>
+  </div>
+
+</body>
+</html>
